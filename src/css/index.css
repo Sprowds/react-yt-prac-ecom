@@ -1,0 +1,24 @@
+@import "./reset.css";
+
+@import url("https://fonts.googleapis.com/css?family=Montserrat:regular,600,700");
+
+:root {
+  --primary-color: #222;
+}
+
+body {
+  background-color: #fff;
+  color: var(--primary-color);
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 10px;
+}

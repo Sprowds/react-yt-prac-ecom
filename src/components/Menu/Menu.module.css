@@ -1,0 +1,12 @@
+.menu {
+  display: flex;
+  gap: 30px;
+}
+
+.item {
+  transition: 0.2s;
+}
+
+.item:hover {
+  color: red;
+}
